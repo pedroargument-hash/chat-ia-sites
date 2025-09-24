@@ -1,0 +1,12 @@
+{
+  "name": "chat-ia-sites",
+  "version": "1.0.0",
+  "description": "API para chat do Google Sites com Gemini",
+  "main": "api/chat.js",
+  "scripts": {
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.11.3"
+  }
+}
